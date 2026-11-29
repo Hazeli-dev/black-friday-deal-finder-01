@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday Deals, Checked Live</title>
+<meta name="description" content="25 real Black Friday and Cyber Monday deals, each checked live at its store on 28 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">BLACK FRIDAY 2026 &middot; 27&ndash;30 NOV</p>
+    <h1>DealHound</h1>
+    <p class="tagline">Real Black Friday deals, checked live at the store &mdash; with an honest verdict on each one.</p>
+    <p class="sale-note" id="sale-note"></p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Search deals — try &lsquo;airpods&rsquo;, &lsquo;OLED TV&rsquo;, &lsquo;laptop&rsquo;&hellip;" aria-label="Search deals">
+      <div class="selects">
+        <label>Store
+          <select id="store-filter" aria-label="Filter by store"></select>
+        </label>
+        <label>Discount
+          <select id="discount-filter" aria-label="Filter by discount"></select>
+        </label>
+        <label>Sort
+          <select id="sort-filter" aria-label="Sort deals"></select>
+        </label>
+      </div>
+    </div>
+    <div class="chips" id="category-chips" aria-label="Filter by category"></div>
+    <p class="stats" id="stats"></p>
+  </div>
+</header>
+<main>
+  <p class="result-count" id="result-count"></p>
+  <section class="grid" id="deal-list" aria-label="Deals"></section>
+  <section id="deal-detail" hidden></section>
+</main>
+<footer>
+  <p>DealHound is an independent deal finder. Every price was read at the named store or in a deals source that names the store, on 28 Nov 2026 — see each deal for its source and check time. Prices can change; confirm on the store page before you buy. Store names and product names belong to their owners; links go to the store's own product page.</p>
+  <p class="how">How the verdict works: <strong>New low</strong> = the lowest price on record for that product, or 50%+ off. <strong>Strong price</strong> = 25&ndash;49% off a current product. <strong>Fair deal</strong> = 13&ndash;24% off; real saving, modest cut. <strong>Small but real</strong> = under 15% off on a product that almost never goes on sale.</p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
